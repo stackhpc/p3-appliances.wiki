@@ -7,3 +7,4 @@
 - change so running tf directly (so there's a prompt before infra gets changed/destroyed!)
 - Remove need for /etc/hosts
 - Do something like euclid does for setting slurm nodes: `num_nodes: "{{ groups['euclid-cam_compute'] | length }}"`
+- Why do we need os-config to retrieve secrets when we could just copy it from the deployment host?
