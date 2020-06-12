@@ -9,3 +9,4 @@
 - Do something like euclid does for setting slurm nodes: `num_nodes: "{{ groups['euclid-cam_compute'] | length }}"`
 - Why do we need os-config to retrieve secrets when we could just copy it from the deployment host?
 - Remove the need for the "alaska" group in group_vars/, or at least make it so we don't need things here to create the cluster.
+- The "openhpc_packages" and "extra_packages" vars overlap; really we want to be able to install on specific (groups of) nodes too. E.g. git only on head node?
