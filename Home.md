@@ -6,4 +6,4 @@
 - (openhpc) Allow network fs for /etc/slurm.conf, with appropriate daemon startup
 - change so running tf directly (so there's a prompt before infra gets changed/destroyed!)
 - Remove need for /etc/hosts
-
+- Do something like euclid does for setting slurm nodes: `num_nodes: "{{ groups['euclid-cam_compute'] | length }}"`
